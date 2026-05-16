@@ -1,0 +1,46 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Frozen",
+      "posterPath": "images/frozen.webp"
+    },
+    {
+      "id": "2",
+      "title": "Finding Nemo",
+      "posterPath": "images/Finding Nemo.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Incredibles",
+      "posterPath": "images/the-incredibles.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Kung Fu Panda",
+      "posterPath": "images/Kung-Fu-Panda.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Zootopia",
+      "posterPath": "images/zootopia.png"
+    },
+    {
+      "id": "6",
+      "title": "Shinchan",
+      "posterPath": "images/shinchan.webp"
+    },
+    {
+      "id": "7",
+      "title": "Doreamon",
+      "posterPath": "images/doreamon.webp"
+    },
+    {
+      "id": "8",
+      "title": "Power Rangers",
+      "posterPath": "images/poer rangers.webp"
+    }
+  ],
+  "favourites": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

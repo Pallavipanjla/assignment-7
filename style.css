@@ -1,0 +1,109 @@
+/* public/css/style.css */
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-container{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    gap: 30px;
+}
+
+.movie-section{
+    width: 45%;
+    min-height: 700px;
+    border: 5px solid black;
+    border-radius: 80px;
+    padding: 30px;
+    background-color: #eeeeee;
+}
+
+.favourite-section{
+    border-color: #4b52d1;
+}
+
+.section-title{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.movies-title{
+    border: 5px solid orange;
+    color: orange;
+}
+
+.fav-title{
+    border: 5px solid #4b52d1;
+    color: #4b52d1;
+}
+
+.movie-list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+}
+
+.movie-card{
+    width: 180px;
+    border: 4px solid gray;
+    border-radius: 35px;
+    overflow: hidden;
+    background-color: white;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.movie-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 10px;
+}
+
+.card-title{
+    font-size: 15px;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.btn-add-fav{
+    border: 3px solid blue;
+    color: blue;
+    font-weight: bold;
+    background: white;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-add-fav:hover{
+    background-color: blue;
+    color: white;
+}
+
+.btn-delete{
+    border: 3px solid red;
+    color: red;
+    font-weight: bold;
+    background: white;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-delete:hover{
+    background-color: red;
+    color: white;
+}
